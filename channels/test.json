@@ -1,25 +1,19 @@
-MEYCIQCm1gj53TJDzShD4vxAYw4YRIFDzffVIi//Yig2YqxAjQIhAJsW0DLwRUCf82PpbcGLglDMmPiZGD2Z4yaSknaVLRpl
+MEYCIQDrXkqunIoC0eyPrzTtZc5VwsfrHqdXs+pMw7QJQQvFKAIhANvR8+19ptYegzaV8JOLjR291FWNfILTaT1uiTkWAdOu
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.1",
-  "serial": 1798835015,
-  "date": "2027-01-01",
-  "file": "CartsCrowns-0.1.0-test.1-Setup.exe",
-  "size": 95410132,
-  "sha256": "6f4e59049ff715d27cda6af8d7ff4f44a062722765ef959a282b4508daff096b",
+  "version": "0.1.0-test.2",
+  "serial": 1798844905,
+  "date": "2027-01-02",
+  "file": "CartsCrowns-0.1.0-test.2-Setup.exe",
+  "size": 95783819,
+  "sha256": "cff10407aaaaa698c9ba87c557856e7e816e4125ee31dd0904cc63d53eaa57fe",
   "notes": {
     "en": [
-      "First test version: the base of the village.",
-      "Build roads stone by stone, a school, stonemason, woodcutter, sawmill and tavern.",
-      "Several storehouses, each with its own limits per product.",
-      "Look at the style and tell us what you would like to see differently."
+      "Medieval lettering in all menus."
     ],
     "nl": [
-      "Eerste testversie: de basis van het dorp.",
-      "Bouw wegen steen voor steen, een school, steenhouwer, houthakker, zagerij en taverne.",
-      "Meerdere opslaghuizen, elk met eigen grenzen per product.",
-      "Kijk vooral naar de stijl en vertel wat je anders wilt zien."
+      "Middeleeuwse letters in alle menu's."
     ]
   }
 }
