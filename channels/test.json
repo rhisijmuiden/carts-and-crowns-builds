@@ -1,19 +1,29 @@
-MEYCIQDrXkqunIoC0eyPrzTtZc5VwsfrHqdXs+pMw7QJQQvFKAIhANvR8+19ptYegzaV8JOLjR291FWNfILTaT1uiTkWAdOu
+MEQCIDfbKKKrqUXM6saCgTkvnjgWIVRzX9rTPayX8Um/VX7cAiBObDc1QggS0SsDhQjAZxxQ/bUfFOrIf1mDgY1T5wlyCg==
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.2",
-  "serial": 1798844905,
+  "version": "0.1.0-test.3",
+  "serial": 1798859471,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.2-Setup.exe",
-  "size": 95783819,
-  "sha256": "cff10407aaaaa698c9ba87c557856e7e816e4125ee31dd0904cc63d53eaa57fe",
+  "file": "CartsCrowns-0.1.0-test.3-Setup.exe",
+  "size": 300186883,
+  "sha256": "9049e9d48a995f1c1fcd84537fa64f7103570b44c37dcbfcde46acb919b9a43c",
   "notes": {
     "en": [
-      "Medieval lettering in all menus."
+      "A whole new look: every building, rock, tree and villager is redone with real stone, shingles, cloth and hair.",
+      "Building sites start with rope and stakes, then a palisade, a wooden frame and scaffolding.",
+      "Guests eat and drink at the tables of the tavern, and you can see every trade at work.",
+      "Flags wave in the wind, and villagers show what they are thinking of.",
+      "The menu at the left now has portraits of every trade on parchment.",
+      "Villages from earlier test versions cannot be opened in this version. They stay on your computer."
     ],
     "nl": [
-      "Middeleeuwse letters in alle menu's."
+      "Een heel nieuw uiterlijk: alle gebouwen, rotsen, bomen en mensen zijn opnieuw gemaakt met echte stenen, dakspanen, stof en haar.",
+      "Een bouwplaats begint met touw en paaltjes, daarna komen een palissade, een houten geraamte en steigers.",
+      "Gasten eten en drinken aan de tafels van de taveerne, en je ziet elk beroep aan het werk.",
+      "Vlaggen wapperen in de wind, en mensen laten zien waar ze aan denken.",
+      "Het menu links heeft nu portretten van alle beroepen op perkament.",
+      "Dorpen uit eerdere testversies kun je in deze versie niet openen. Ze blijven wel op je computer staan."
     ]
   }
 }
