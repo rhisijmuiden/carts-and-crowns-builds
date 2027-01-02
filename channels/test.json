@@ -1,31 +1,25 @@
-MEQCIG5H4YaUuY93I1XG+MzUISh/MA2NXJ6BycBqLRPCnAzxAiBEaKtxwWrJ0sc3ZjDHqNPPERY/dnU0S0ugGyP09qnOFA==
+MEUCIASs09FaQltEby47AyR6jeWM975K3LAKFafL/RwRdR+nAiEA81RrLWcw+hxNQFCezaDIyfM3LJmorVF6vhwiLoFyFiM=
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.4",
-  "serial": 1798892511,
+  "version": "0.1.0-test.5",
+  "serial": 1798894194,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.4-Setup.exe",
-  "size": 344533083,
-  "sha256": "ade10a822cb830be418fdf99df973a31a654874612a615cbfaad91b3b73a8905",
+  "file": "CartsCrowns-0.1.0-test.5-Setup.exe",
+  "size": 344534060,
+  "sha256": "869a3958b4ff69ea865f30278f042b4039ab5d834dc67cdde705c09f72438fed",
   "notes": {
     "en": [
-      "Your village can now bake its own bread: farm land, a farm, a windmill and a bakery.",
-      "Lay farm land by dragging from corner to corner. Builders dig it, farmers sow, reap with the scythe and thresh the grain.",
-      "Grain grows before your eyes: green shoots, tall stalks, golden ears, and stubble after the harvest.",
-      "The sails of the windmill turn, and faster while the miller is grinding.",
-      "New villagers with their own clothes and tools: farmers, a miller and a baker.",
-      "New sounds for the field, the mill and the bakery.",
-      "Villages from test version 3 keep working."
+      "Click the school and train someone at once: every profession is in view, and one click is enough.",
+      "Click someone in the waiting row to cancel.",
+      "The people and goods pages are more compact, so buttons no longer fall outside the menu.",
+      "Your saved villages keep working."
     ],
     "nl": [
-      "Je dorp kan nu zelf brood bakken: met akkers, een boerderij, een windmolen en een bakkerij.",
-      "Een akker leg je aan door van hoek tot hoek te slepen. Bouwers spitten, boeren zaaien, maaien met de zeis en dorsen het graan.",
-      "Het graan groeit voor je ogen: groene sprietjes, hoge halmen, gouden aren, en stoppels na de oogst.",
-      "De wieken van de molen draaien, en sneller als de molenaar maalt.",
-      "Nieuwe dorpelingen met eigen kleding en gereedschap: boeren, een molenaar en een bakker.",
-      "Nieuwe geluiden voor de akker, de molen en de bakkerij.",
-      "Dorpen uit testversie 3 blijven gewoon werken."
+      "Klik op de school en leid direct iemand op: alle beroepen staan in beeld en één klik is genoeg.",
+      "Klik op iemand in de wachtrij om die opleiding te annuleren.",
+      "De pagina's met mensen en goederen zijn compacter, zodat knoppen niet meer buiten het menu vallen.",
+      "Je opgeslagen dorpen blijven gewoon werken."
     ]
   }
 }
