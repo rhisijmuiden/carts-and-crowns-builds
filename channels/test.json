@@ -1,25 +1,29 @@
-MEUCIASs09FaQltEby47AyR6jeWM975K3LAKFafL/RwRdR+nAiEA81RrLWcw+hxNQFCezaDIyfM3LJmorVF6vhwiLoFyFiM=
+MEYCIQCGMmIquji8aEgR8kxAXyu/rNWEDrXcLjmgCBlWY4it9gIhANS1ZlGZaKOTh9Wcfb1TV3a0nSiq/7UmVefP1dIptuni
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.5",
-  "serial": 1798894194,
+  "version": "0.1.0-test.6",
+  "serial": 1798896594,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.5-Setup.exe",
-  "size": 344534060,
-  "sha256": "869a3958b4ff69ea865f30278f042b4039ab5d834dc67cdde705c09f72438fed",
+  "file": "CartsCrowns-0.1.0-test.6-Setup.exe",
+  "size": 356202993,
+  "sha256": "1daf0abface7d2d76d8498708ea5f519e3071bd64079cdff6eca12021378703d",
   "notes": {
     "en": [
-      "Click the school and train someone at once: every profession is in view, and one click is enough.",
-      "Click someone in the waiting row to cancel.",
-      "The people and goods pages are more compact, so buttons no longer fall outside the menu.",
-      "Your saved villages keep working."
+      "A new village gets a map four times as large, with a river and lakes. Your saved villages keep their own map and keep working.",
+      "New: the forester plants new trees. Woodcutters then only have to fell.",
+      "Place a flag for woodcutters, stonemasons and the forester to choose where they work.",
+      "Build a bridge over the water, for carriers as well.",
+      "Carriers empty full workshops first. Flour goes straight to the baker and bread to the store.",
+      "The menu on the left is narrower, with smaller icons, and short stutters are gone."
     ],
     "nl": [
-      "Klik op de school en leid direct iemand op: alle beroepen staan in beeld en één klik is genoeg.",
-      "Klik op iemand in de wachtrij om die opleiding te annuleren.",
-      "De pagina's met mensen en goederen zijn compacter, zodat knoppen niet meer buiten het menu vallen.",
-      "Je opgeslagen dorpen blijven gewoon werken."
+      "Een nieuw dorp krijgt een vier keer zo grote kaart, met een rivier en meren. Je opgeslagen dorpen houden hun eigen kaart en blijven werken.",
+      "Nieuw: de boswachter plant nieuwe bomen. Houthakkers hoeven dan alleen nog te kappen.",
+      "Zet een vlag voor houthakkers, steenhouwers en de boswachter en kies zo waar ze werken.",
+      "Bouw een brug over het water, ook voor de dragers.",
+      "Dragers halen volle werkplaatsen eerst leeg. Meel gaat direct naar de bakker en brood naar de opslag.",
+      "Het menu links is smaller, met kleinere icoontjes, en korte haperingen zijn weg."
     ]
   }
 }
