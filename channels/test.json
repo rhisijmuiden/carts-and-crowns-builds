@@ -1,27 +1,29 @@
-MEQCIFDs6PYj2nHIE2tCIIUl+HMwkL0+H/pp1c5rrL16kvWHAiBJQ6YZMJ6vY/c9q+JiKSSYFwne966WXGy4mdYgsaaTEg==
+MEYCIQCMxebPP+zZhBEozd2/vlUhgs9bltJZMGYhtWYG000TxQIhAK7C/birKI5g/aRTpPnteN8dp7U4pOwiBwwRploLFrlq
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.8",
-  "serial": 1798907492,
+  "version": "0.1.0-test.9",
+  "serial": 1798916384,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.8-Setup.exe",
-  "size": 441820811,
-  "sha256": "53d55e46e1e05dfb1bbe8156fed252363f5dc7575058af07913652c6872a6ea1",
+  "file": "CartsCrowns-0.1.0-test.9-Setup.exe",
+  "size": 499035580,
+  "sha256": "06511eaf49efb5795987492c8d80154f2620c00a22f59f20707411f57bcf188c",
   "notes": {
     "en": [
-      "Hunter's hut: deer now live in the woods. The hunter follows them with a bow; the herds always stay large enough.",
-      "The butcher makes sausages from deer too, and keeps the hides of pigs and deer.",
-      "Tannery: hides are soaked, scraped and turned into leather.",
-      "Shoemaker: with good shoes everyone walks a quarter faster. They wear out, so people come back for new ones.",
-      "Your saved villages keep working. Deer move into the woods by themselves."
+      "Coal, gold and iron mines: miners go into the rock and break up what they bring out. Ore now shows in the rocks.",
+      "Coal and ore lie in buckets. Carriers bring two at a time with a yoke on their shoulders.",
+      "Mint: gold ore and coal become coins. Every lesson at the school now costs one purse of coins.",
+      "Smeltery: a tall round furnace melts iron ore and pours glowing bars, under big clouds of black smoke.",
+      "Smithy: the smith forges tools. Craftsmen and builders with good tools work a quarter faster.",
+      "New villages start with 40 purses of coins. Your saved villages keep working and get 30 as a gift."
     ],
     "nl": [
-      "Jagershut: in het bos leven nu herten. De jager volgt ze met pijl en boog; de kuddes blijven altijd groot genoeg.",
-      "De slager maakt ook worst van herten, en bewaart de huiden van varkens en herten.",
-      "Leerlooierij: huiden worden geweekt, geschraapt en tot leer gemaakt.",
-      "Schoenmakerij: met goede schoenen loopt iedereen een kwart sneller. Ze slijten, dus mensen komen terug voor nieuwe.",
-      "Je opgeslagen dorpen blijven werken. De herten komen vanzelf in het bos wonen."
+      "Kolen-, goud- en ijzermijnen: mijnwerkers gaan de rots in en slaan stuk wat ze naar buiten brengen. In de rotsen zie je nu erts.",
+      "Kolen en erts liggen in emmers. Dragers nemen er met een juk op de schouders twee tegelijk mee.",
+      "Munterij: van gouderts en kolen worden munten gemaakt. Elke les op de school kost nu een buidel munten.",
+      "Smelterij: een hoge ronde oven smelt ijzererts en giet gloeiende staven, onder grote zwarte rookwolken.",
+      "Smederij: de smid maakt gereedschap. Vaklui en bouwers met goed gereedschap werken een kwart sneller.",
+      "Nieuwe dorpen beginnen met 40 buidels munten. Je opgeslagen dorpen blijven werken en krijgen er 30 cadeau."
     ]
   }
 }
