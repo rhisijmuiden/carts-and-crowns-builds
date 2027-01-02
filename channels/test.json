@@ -1,29 +1,27 @@
-MEYCIQCGMmIquji8aEgR8kxAXyu/rNWEDrXcLjmgCBlWY4it9gIhANS1ZlGZaKOTh9Wcfb1TV3a0nSiq/7UmVefP1dIptuni
+MEYCIQDUC6n1uyCVj/xmCqlvrOb9k2YYvuS/qRkPG0J7mP1o7wIhAPlazOxUAvJWY5fgX1xm7D+oVxK+xpIAokyIstcnOoj7
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.6",
-  "serial": 1798896594,
+  "version": "0.1.0-test.7",
+  "serial": 1798900975,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.6-Setup.exe",
-  "size": 356202993,
-  "sha256": "1daf0abface7d2d76d8498708ea5f519e3071bd64079cdff6eca12021378703d",
+  "file": "CartsCrowns-0.1.0-test.7-Setup.exe",
+  "size": 404875864,
+  "sha256": "79908ff8dd04bd912866f5c4a8bacc3ab06d90e834cc5093596ec32c074babc4",
   "notes": {
     "en": [
-      "A new village gets a map four times as large, with a river and lakes. Your saved villages keep their own map and keep working.",
-      "New: the forester plants new trees. Woodcutters then only have to fell.",
-      "Place a flag for woodcutters, stonemasons and the forester to choose where they work.",
-      "Build a bridge over the water, for carriers as well.",
-      "Carriers empty full workshops first. Flour goes straight to the baker and bread to the store.",
-      "The menu on the left is narrower, with smaller icons, and short stutters are gone."
+      "Fisherman's hut: the fisherman casts a line from the bank. A flag shows him where.",
+      "Vineyard: lay vine land, watch the grapes ripen and see them trodden into wine.",
+      "Swine farm and butcher: pigs grow on grain, walk along on a rope and become sausages for the tavern.",
+      "People now eat bread, fish, sausages and wine. Four new villagers, each with their own clothes and tools.",
+      "Your saved villages keep working and can build everything new."
     ],
     "nl": [
-      "Een nieuw dorp krijgt een vier keer zo grote kaart, met een rivier en meren. Je opgeslagen dorpen houden hun eigen kaart en blijven werken.",
-      "Nieuw: de boswachter plant nieuwe bomen. Houthakkers hoeven dan alleen nog te kappen.",
-      "Zet een vlag voor houthakkers, steenhouwers en de boswachter en kies zo waar ze werken.",
-      "Bouw een brug over het water, ook voor de dragers.",
-      "Dragers halen volle werkplaatsen eerst leeg. Meel gaat direct naar de bakker en brood naar de opslag.",
-      "Het menu links is smaller, met kleinere icoontjes, en korte haperingen zijn weg."
+      "Vissershut: de visser gooit vanaf de oever een hengel uit. Met een vlag wijs je de plek aan.",
+      "Wijngaard: leg wijnranken aan, zie de druiven rijpen en kijk hoe er wijn van wordt getreden.",
+      "Varkenshouderij en slagerij: varkens groeien op graan, lopen mee aan een touw en worden worst voor de taverne.",
+      "Mensen eten nu brood, vis, worst en wijn. Vier nieuwe dorpelingen met eigen kleding en gereedschap.",
+      "Je opgeslagen dorpen blijven werken en kunnen alles wat nieuw is bouwen."
     ]
   }
 }
