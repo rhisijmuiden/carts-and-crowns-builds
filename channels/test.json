@@ -1,29 +1,31 @@
-MEQCIDfbKKKrqUXM6saCgTkvnjgWIVRzX9rTPayX8Um/VX7cAiBObDc1QggS0SsDhQjAZxxQ/bUfFOrIf1mDgY1T5wlyCg==
+MEQCIG5H4YaUuY93I1XG+MzUISh/MA2NXJ6BycBqLRPCnAzxAiBEaKtxwWrJ0sc3ZjDHqNPPERY/dnU0S0ugGyP09qnOFA==
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.3",
-  "serial": 1798859471,
+  "version": "0.1.0-test.4",
+  "serial": 1798892511,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.3-Setup.exe",
-  "size": 300186883,
-  "sha256": "9049e9d48a995f1c1fcd84537fa64f7103570b44c37dcbfcde46acb919b9a43c",
+  "file": "CartsCrowns-0.1.0-test.4-Setup.exe",
+  "size": 344533083,
+  "sha256": "ade10a822cb830be418fdf99df973a31a654874612a615cbfaad91b3b73a8905",
   "notes": {
     "en": [
-      "A whole new look: every building, rock, tree and villager is redone with real stone, shingles, cloth and hair.",
-      "Building sites start with rope and stakes, then a palisade, a wooden frame and scaffolding.",
-      "Guests eat and drink at the tables of the tavern, and you can see every trade at work.",
-      "Flags wave in the wind, and villagers show what they are thinking of.",
-      "The menu at the left now has portraits of every trade on parchment.",
-      "Villages from earlier test versions cannot be opened in this version. They stay on your computer."
+      "Your village can now bake its own bread: farm land, a farm, a windmill and a bakery.",
+      "Lay farm land by dragging from corner to corner. Builders dig it, farmers sow, reap with the scythe and thresh the grain.",
+      "Grain grows before your eyes: green shoots, tall stalks, golden ears, and stubble after the harvest.",
+      "The sails of the windmill turn, and faster while the miller is grinding.",
+      "New villagers with their own clothes and tools: farmers, a miller and a baker.",
+      "New sounds for the field, the mill and the bakery.",
+      "Villages from test version 3 keep working."
     ],
     "nl": [
-      "Een heel nieuw uiterlijk: alle gebouwen, rotsen, bomen en mensen zijn opnieuw gemaakt met echte stenen, dakspanen, stof en haar.",
-      "Een bouwplaats begint met touw en paaltjes, daarna komen een palissade, een houten geraamte en steigers.",
-      "Gasten eten en drinken aan de tafels van de taveerne, en je ziet elk beroep aan het werk.",
-      "Vlaggen wapperen in de wind, en mensen laten zien waar ze aan denken.",
-      "Het menu links heeft nu portretten van alle beroepen op perkament.",
-      "Dorpen uit eerdere testversies kun je in deze versie niet openen. Ze blijven wel op je computer staan."
+      "Je dorp kan nu zelf brood bakken: met akkers, een boerderij, een windmolen en een bakkerij.",
+      "Een akker leg je aan door van hoek tot hoek te slepen. Bouwers spitten, boeren zaaien, maaien met de zeis en dorsen het graan.",
+      "Het graan groeit voor je ogen: groene sprietjes, hoge halmen, gouden aren, en stoppels na de oogst.",
+      "De wieken van de molen draaien, en sneller als de molenaar maalt.",
+      "Nieuwe dorpelingen met eigen kleding en gereedschap: boeren, een molenaar en een bakker.",
+      "Nieuwe geluiden voor de akker, de molen en de bakkerij.",
+      "Dorpen uit testversie 3 blijven gewoon werken."
     ]
   }
 }
