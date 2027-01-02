@@ -1,27 +1,27 @@
-MEYCIQDUC6n1uyCVj/xmCqlvrOb9k2YYvuS/qRkPG0J7mP1o7wIhAPlazOxUAvJWY5fgX1xm7D+oVxK+xpIAokyIstcnOoj7
+MEQCIFDs6PYj2nHIE2tCIIUl+HMwkL0+H/pp1c5rrL16kvWHAiBJQ6YZMJ6vY/c9q+JiKSSYFwne966WXGy4mdYgsaaTEg==
 {
   "game": "carts-and-crowns",
   "channel": "test",
-  "version": "0.1.0-test.7",
-  "serial": 1798900975,
+  "version": "0.1.0-test.8",
+  "serial": 1798907492,
   "date": "2027-01-02",
-  "file": "CartsCrowns-0.1.0-test.7-Setup.exe",
-  "size": 404875864,
-  "sha256": "79908ff8dd04bd912866f5c4a8bacc3ab06d90e834cc5093596ec32c074babc4",
+  "file": "CartsCrowns-0.1.0-test.8-Setup.exe",
+  "size": 441820811,
+  "sha256": "53d55e46e1e05dfb1bbe8156fed252363f5dc7575058af07913652c6872a6ea1",
   "notes": {
     "en": [
-      "Fisherman's hut: the fisherman casts a line from the bank. A flag shows him where.",
-      "Vineyard: lay vine land, watch the grapes ripen and see them trodden into wine.",
-      "Swine farm and butcher: pigs grow on grain, walk along on a rope and become sausages for the tavern.",
-      "People now eat bread, fish, sausages and wine. Four new villagers, each with their own clothes and tools.",
-      "Your saved villages keep working and can build everything new."
+      "Hunter's hut: deer now live in the woods. The hunter follows them with a bow; the herds always stay large enough.",
+      "The butcher makes sausages from deer too, and keeps the hides of pigs and deer.",
+      "Tannery: hides are soaked, scraped and turned into leather.",
+      "Shoemaker: with good shoes everyone walks a quarter faster. They wear out, so people come back for new ones.",
+      "Your saved villages keep working. Deer move into the woods by themselves."
     ],
     "nl": [
-      "Vissershut: de visser gooit vanaf de oever een hengel uit. Met een vlag wijs je de plek aan.",
-      "Wijngaard: leg wijnranken aan, zie de druiven rijpen en kijk hoe er wijn van wordt getreden.",
-      "Varkenshouderij en slagerij: varkens groeien op graan, lopen mee aan een touw en worden worst voor de taverne.",
-      "Mensen eten nu brood, vis, worst en wijn. Vier nieuwe dorpelingen met eigen kleding en gereedschap.",
-      "Je opgeslagen dorpen blijven werken en kunnen alles wat nieuw is bouwen."
+      "Jagershut: in het bos leven nu herten. De jager volgt ze met pijl en boog; de kuddes blijven altijd groot genoeg.",
+      "De slager maakt ook worst van herten, en bewaart de huiden van varkens en herten.",
+      "Leerlooierij: huiden worden geweekt, geschraapt en tot leer gemaakt.",
+      "Schoenmakerij: met goede schoenen loopt iedereen een kwart sneller. Ze slijten, dus mensen komen terug voor nieuwe.",
+      "Je opgeslagen dorpen blijven werken. De herten komen vanzelf in het bos wonen."
     ]
   }
 }
